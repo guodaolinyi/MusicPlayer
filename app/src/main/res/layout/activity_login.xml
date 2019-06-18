@@ -13,13 +13,16 @@
         android:layout_height="wrap_content"
         android:layout_alignParentStart="true"
         android:layout_centerVertical="true"
-        android:layout_margin="10dp"
         android:layout_marginStart="10dp"
         android:layout_marginTop="50dp"
         android:layout_marginEnd="10dp"
         android:layout_marginBottom="50dp"
         android:orientation="vertical">
-
+<ImageView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:src="@drawable/nologin_avatar"
+    android:layout_gravity="center"/>
         <EditText
             android:id="@+id/qqnum"
             android:layout_width="360dp"
@@ -44,11 +47,13 @@
 
         <Button
             android:id="@+id/loginbtn"
-            android:layout_width="360dp"
-            android:layout_height="60dp"
+            android:layout_width="330dp"
+            android:layout_height="50dp"
             android:layout_marginTop="10dp"
-            android:background="#00acee"
+            android:background="#fd2b1c"
             android:textSize="24sp"
+            android:text="@string/nav_nologin_btn"
+            android:textColor="#ffffff"
             android:layout_gravity="center_horizontal"/>
     </LinearLayout>
 
