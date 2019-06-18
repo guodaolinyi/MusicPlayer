@@ -34,5 +34,14 @@
                 android:title="@string/menu_send" />
         </menu>
     </item>
-
+    <group android:checkableBehavior="all">
+        <item
+            android:id="@+id/nav_home1"
+            android:icon="@drawable/ic_menu_camera"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_gallery1"
+            android:icon="@drawable/ic_menu_gallery"
+            android:title="@string/menu_gallery" />
+    </group>
 </menu>

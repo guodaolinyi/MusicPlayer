@@ -63,7 +63,7 @@ public class BaseActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         ViewGroup mDecorView = (ViewGroup) getWindow().getDecorView();
         mContentContainer = (FrameLayout) ((ViewGroup) mDecorView.getChildAt(0)).getChildAt(1);
-        mFloatView =  LayoutInflater.from(getBaseContext()).inflate(R.layout.footer_music_control_layout, null);
+        mFloatView =  LayoutInflater.from(getBaseContext()).inflate(R.layout.nav_footer_bar, null);
     }
 
     @Override

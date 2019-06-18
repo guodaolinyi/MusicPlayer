@@ -13,4 +13,9 @@
     <string name="menu_tools">Tools</string>
     <string name="menu_share">Share</string>
     <string name="menu_send">Send</string>
+
+    <!--未登录状态-->
+    <string name="nav_nologin_tips">登录网易云音乐</string>
+    <string name="nav_nologin_message">手机电脑多端同步，经享海量高品质音乐</string>
+    <string name="nav_nologin_btn">立即登录</string>
 </resources>

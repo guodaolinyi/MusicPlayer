@@ -4,4 +4,6 @@
     <color name="colorPrimaryDark">#dc3f36</color>
     <color name="colorAccent">#D81B60</color>
     <color name="transparent">#00FFFFFF</color>
+    <!--文字颜色-->
+    <color name="colorText">#333333</color>
 </resources>
