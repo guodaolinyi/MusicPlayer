@@ -5,10 +5,9 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.support.v7.app.AppCompatActivity;
 import com.tinywo.musicplayer.R;
-import com.tinywo.musicplayer.model.Music;
 
 public class SplashActivity extends AppCompatActivity {
-    private final int SPLASH_DISPLAY_LENGHT = 3000;
+    private final int SPLASH_DISPLAY_LENGHT = 2500;
     private Handler handler;
 
     @Override
