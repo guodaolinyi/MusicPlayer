@@ -29,6 +29,12 @@ import com.tinywo.musicplayer.storage.preference.Preferences;
 import com.tinywo.musicplayer.utils.PermissionReq;
 import com.tinywo.musicplayer.utils.binding.ViewBinder;
 
+import android.view.KeyEvent;
+import android.widget.Toast;
+
+import java.util.Timer;
+import java.util.TimerTask;
+
 /**
  * 基类<br>
  * 如果继承本类，需要在 layout 中添加 {@link Toolbar} ，并将 AppTheme 继承 Theme.AppCompat.NoActionBar 。
@@ -52,6 +58,38 @@ public abstract class BaseActivity extends AppCompatActivity {
         setVolumeControlStream(AudioManager.STREAM_MUSIC);
         handler = new Handler(Looper.getMainLooper());
         bindService();
+    }
+
+    /*退出方法----------------------------------------------------------------*/
+    //声明一个全局布尔值，默认为false
+    public boolean isExit = false;
+
+    //重写onKeyDown方法
+    public boolean onKeyDown(int keyCode, KeyEvent event) {
+        if (keyCode == KeyEvent.KEYCODE_BACK) {//当返回键被按下时
+            //调用退出方法
+            exit();
+        }
+        return false;
+    }
+
+    //exit()退出方法
+    private void exit() {
+        Timer timer;//声明一个定时器
+        if (!isExit) {
+            isExit = true;
+            Toast.makeText(BaseActivity.this, "再按一次退出", Toast.LENGTH_SHORT).show();//Toast提示
+            timer = new Timer();//得到定时器
+            //执行定时任务，两秒内如果没有再次按下，把isExit值恢复为false,再次按下返回键时继续判断
+            timer.schedule(new TimerTask() {
+                @Override
+                public void run() {
+                    isExit = false;
+                }
+            }, 2000);
+        } else {
+            finish();
+        }
     }
 
     @StyleRes
