@@ -74,4 +74,7 @@
     <string name="grant_permission_setting">授权成功，请在再次操作以设置铃声</string>
     <string name="no_permission_select_image">没有权限，无法选择图片！</string>
     <string name="activity_playlist">播放列表</string>
+    <string name="nav_nologin_tips">登录网易云音乐</string>
+    <string name="nav_nologin_message">手机电脑多端同步，经享海量高品质音乐</string>
+    <string name="nav_nologin_btn">立即登录</string>
 </resources>

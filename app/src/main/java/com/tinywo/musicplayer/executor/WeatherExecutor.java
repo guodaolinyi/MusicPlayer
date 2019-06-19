@@ -67,15 +67,15 @@ import com.tinywo.musicplayer.utils.binding.ViewBinder;
 public class WeatherExecutor implements IExecutor, AMapLocalWeatherListener {
     private static final String TAG = "WeatherExecutor";
     private Context mContext;
-    @Bind(R.id.ll_weather)
+    //@Bind(R.id.ll_weather)
     private LinearLayout llWeather;
-    @Bind(R.id.iv_weather_icon)
+    //@Bind(R.id.iv_weather_icon)
     private ImageView ivIcon;
-    @Bind(R.id.tv_weather_temp)
+    //@Bind(R.id.tv_weather_temp)
     private TextView tvTemp;
-    @Bind(R.id.tv_weather_city)
+    //@Bind(R.id.tv_weather_city)
     private TextView tvCity;
-    @Bind(R.id.tv_weather_wind)
+    //@Bind(R.id.tv_weather_wind)
     private TextView tvWind;
 
     public WeatherExecutor(Context context, View navigationHeader) {

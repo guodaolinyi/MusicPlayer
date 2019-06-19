@@ -6,52 +6,41 @@
     android:theme="@style/ThemeOverlay.AppCompat.Dark">
 
     <LinearLayout
-        android:id="@+id/ll_weather"
         android:layout_width="match_parent"
-        android:layout_height="176dp"
+        android:layout_height="@dimen/nav_header_height"
         android:gravity="bottom"
         android:orientation="vertical"
-        android:padding="@dimen/activity_horizontal_margin"
-        android:visibility="invisible">
-
-        <LinearLayout
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:orientation="horizontal">
-
-            <ImageView
-                android:id="@+id/iv_weather_icon"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:contentDescription="@null"
-                android:src="@drawable/ic_weather_cloudy" />
-
-            <TextView
-                android:id="@+id/tv_weather_temp"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginLeft="@dimen/activity_horizontal_margin"
-                android:text="5°"
-                android:textColor="@color/white"
-                android:textSize="48sp" />
-        </LinearLayout>
+        android:paddingLeft="@dimen/activity_horizontal_margin"
+        android:paddingRight="@dimen/activity_horizontal_margin"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark">
 
         <TextView
-            android:id="@+id/tv_weather_city"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="杭州市"
-            android:textColor="@color/white"
-            android:textSize="14sp" />
+            android:paddingTop="@dimen/nav_header_vertical_spacing"
+            android:text="@string/nav_nologin_tips"
+            android:textSize="@dimen/nav_nologin_text_size"
+            android:textColor="@color/colorText"
+            android:gravity="center"/>
 
         <TextView
-            android:id="@+id/tv_weather_wind"
-            android:layout_width="wrap_content"
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
-            android:text="西北风5级 湿度78%"
-            android:textColor="@color/white"
-            android:textSize="14sp" />
+            android:text="@string/nav_nologin_message"
+            android:textSize="@dimen/nav_nologin_text_size"
+            android:gravity="center"
+            android:textColor="@color/colorText"/>
+
+        <Button
+            android:id="@+id/notlogin_btn"
+            android:layout_width="160dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/nologin_btn"
+            android:text="@string/nav_nologin_btn"
+            android:textColor="@color/colorText"/>
+
     </LinearLayout>
 </FrameLayout>

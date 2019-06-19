@@ -72,7 +72,7 @@ public class MusicActivity extends BaseActivity implements View.OnClickListener,
     @Override
     protected void onServiceBound() {
         setupView();
-        updateWeather();
+        //updateWeather();
         controlPanel = new ControlPanel(flPlayBar);
         naviMenuExecutor = new NaviMenuExecutor(this);
         AudioPlayer.get().addOnPlayEventListener(controlPanel);
@@ -108,7 +108,7 @@ public class MusicActivity extends BaseActivity implements View.OnClickListener,
         mViewPager.addOnPageChangeListener(this);
         navigationView.setNavigationItemSelectedListener(this);
     }
-
+/*
     private void updateWeather() {
         PermissionReq.with(this)
                 .permissions(Manifest.permission.ACCESS_FINE_LOCATION,
@@ -126,7 +126,7 @@ public class MusicActivity extends BaseActivity implements View.OnClickListener,
                 })
                 .request();
     }
-
+*/
     private void parseIntent() {
         Intent intent = getIntent();
         if (intent.hasExtra(Extras.EXTRA_NOTIFICATION)) {
