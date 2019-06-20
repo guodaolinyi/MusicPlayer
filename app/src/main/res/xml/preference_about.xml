@@ -5,13 +5,13 @@
             android:key="version"
             android:summary="v 1.0"
             android:title="当前版本" />
-        <!--<Preference
+       <!-- <Preference
             android:key="share"
             android:title="@string/menu_share" />
         <Preference
             android:key="star"
             android:summary="前往项目地址给个Star，鼓励作者"
-            android:title="给我点赞" />-->
+            android:title="给我点赞" />
     </PreferenceCategory>
     <PreferenceCategory android:title="关于作者">
         <Preference
@@ -33,6 +33,6 @@
             android:title="在线音乐" />
         <Preference
             android:summary="高德地图"
-            android:title="天气数据" />
+            android:title="天气数据" />-->
     </PreferenceCategory>
 </PreferenceScreen>
