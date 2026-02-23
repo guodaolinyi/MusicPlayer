@@ -36,11 +36,11 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 
 public class SearchMusicActivity extends BaseActivity implements SearchView.OnQueryTextListener
         , AdapterView.OnItemClickListener, OnMoreClickListener {
-    @Bind(R.id.lv_search_music_list)
+    @Bind("lv_search_music_list")
     private ListView lvSearchMusic;
-    @Bind(R.id.ll_loading)
+    @Bind("ll_loading")
     private LinearLayout llLoading;
-    @Bind(R.id.ll_load_fail)
+    @Bind("ll_load_fail")
     private LinearLayout llLoadFail;
     private List<SearchMusic.Song> searchMusicList = new ArrayList<>();
     private SearchMusicAdapter mAdapter = new SearchMusicAdapter(searchMusicList);

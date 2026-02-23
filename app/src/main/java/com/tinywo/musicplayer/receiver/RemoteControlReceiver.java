@@ -9,8 +9,7 @@ import android.view.KeyEvent;
 import com.tinywo.musicplayer.service.AudioPlayer;
 
 /**
- * 耳机线控，仅在5.0以下有效，5.0以上被{@link MediaSessionCompat}接管。
- * Created by hzwangchenyan on 2016/1/21.
+ * 耳机线控，仅�?.0以下有效�?.0以上被{@link MediaSessionCompat}接管�? * Created by hzwangchenyan on 2016/1/21.
  */
 public class RemoteControlReceiver extends BroadcastReceiver {
 

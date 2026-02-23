@@ -20,8 +20,7 @@ public class ID3Tags {
 
     // 标题
     private String title;
-    // 艺术家
-    private String artist;
+    // 艺术�?    private String artist;
     // 专辑
     private String album;
     // 流派

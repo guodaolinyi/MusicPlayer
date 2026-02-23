@@ -158,9 +158,7 @@ public class Notifier {
     }
 
     /**
-     * 如果通过 android.R.id.title 无法获得 title ，
-     * 则通过遍历 notification 布局找到 textSize 最大的 TextView ，应该就是 title 了。
-     */
+     * 如果通过 android.R.id.title 无法获得 title �?     * 则通过遍历 notification 布局找到 textSize 最大的 TextView ，应该就�?title 了�?     */
     private int findTextColor(ViewGroup notificationLayout) {
         List<TextView> textViewList = new ArrayList<>();
         findTextView(notificationLayout, textViewList);

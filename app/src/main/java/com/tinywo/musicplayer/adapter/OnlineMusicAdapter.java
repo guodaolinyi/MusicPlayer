@@ -18,8 +18,7 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 import com.tinywo.musicplayer.utils.binding.ViewBinder;
 
 /**
- * 在线音乐列表适配器
- * Created by wcy on 2015/12/22.
+ * 在线音乐列表适配�? * Created by wcy on 2015/12/22.
  */
 public class OnlineMusicAdapter extends BaseAdapter {
     private List<OnlineMusic> mData;
@@ -82,15 +81,15 @@ public class OnlineMusicAdapter extends BaseAdapter {
     }
 
     private static class ViewHolder {
-        @Bind(R.id.iv_cover)
+        @Bind("iv_cover")
         private ImageView ivCover;
-        @Bind(R.id.tv_title)
+        @Bind("tv_title")
         private TextView tvTitle;
-        @Bind(R.id.tv_artist)
+        @Bind("tv_artist")
         private TextView tvArtist;
-        @Bind(R.id.iv_more)
+        @Bind("iv_more")
         private ImageView ivMore;
-        @Bind(R.id.v_divider)
+        @Bind("v_divider")
         private View vDivider;
 
         public ViewHolder(View view) {

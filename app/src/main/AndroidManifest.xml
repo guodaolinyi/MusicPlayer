@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.tinywo.musicplayer">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -36,22 +35,26 @@
 
         <service android:name="com.tinywo.musicplayer.service.PlayService" />
 
-        <receiver android:name="com.tinywo.musicplayer.receiver.DownloadReceiver">
+        <receiver android:name="com.tinywo.musicplayer.receiver.DownloadReceiver"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.DOWNLOAD_COMPLETE" />
             </intent-filter>
         </receiver>
-        <receiver android:name="com.tinywo.musicplayer.receiver.RemoteControlReceiver">
+        <receiver android:name="com.tinywo.musicplayer.receiver.RemoteControlReceiver"
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MEDIA_BUTTON" />
             </intent-filter>
         </receiver>
-        <receiver android:name="com.tinywo.musicplayer.receiver.StatusBarReceiver">
+        <receiver android:name="com.tinywo.musicplayer.receiver.StatusBarReceiver"
+            android:exported="true">
             <intent-filter>
                 <action android:name="me.wcy.music.STATUS_BAR_ACTIONS" />
             </intent-filter>
         </receiver>
         <activity android:name="com.tinywo.musicplayer.activity.SplashActivity"
+            android:exported="true"
             android:theme="@style/Theme.AppCompat.NoActionBar">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

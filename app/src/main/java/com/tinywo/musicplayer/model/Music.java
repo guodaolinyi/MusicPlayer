@@ -30,8 +30,7 @@ public class Music implements Serializable {
     @Property(nameInDb = "title")
     private String title; // 音乐标题
     @Property(nameInDb = "artist")
-    private String artist; // 艺术家
-    @Property(nameInDb = "album")
+    private String artist; // 艺术�?    @Property(nameInDb = "album")
     private String album; // 专辑
     @Property(nameInDb = "albumId")
     private long albumId; // [本地]专辑ID
@@ -44,8 +43,7 @@ public class Music implements Serializable {
     @Property(nameInDb = "path")
     private String path; // 播放地址
     @Property(nameInDb = "fileName")
-    private String fileName; // [本地]文件名
-    @Property(nameInDb = "fileSize")
+    private String fileName; // [本地]文件�?    @Property(nameInDb = "fileSize")
     private long fileSize; // [本地]文件大小
 
     @Generated(hash = 1263212761)

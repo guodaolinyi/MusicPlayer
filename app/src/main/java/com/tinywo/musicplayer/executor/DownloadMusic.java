@@ -60,12 +60,11 @@ public abstract class DownloadMusic implements IExecutor<Void> {
             Uri uri = Uri.parse(url);
             DownloadManager.Request request = new DownloadManager.Request(uri);
             request.setTitle(FileUtils.getFileName(artist, title));
-            request.setDescription("正在下载…");
+            request.setDescription("正在下载�?);
             request.setDestinationInExternalPublicDir(FileUtils.getRelativeMusicDir(), fileName);
             request.setMimeType(MimeTypeMap.getFileExtensionFromUrl(url));
             request.setAllowedNetworkTypes(DownloadManager.Request.NETWORK_MOBILE | DownloadManager.Request.NETWORK_WIFI);
-            request.setAllowedOverRoaming(false); // 不允许漫游
-            DownloadManager downloadManager = (DownloadManager) AppCache.get().getContext().getSystemService(Context.DOWNLOAD_SERVICE);
+            request.setAllowedOverRoaming(false); // 不允许漫�?            DownloadManager downloadManager = (DownloadManager) AppCache.get().getContext().getSystemService(Context.DOWNLOAD_SERVICE);
             long id = downloadManager.enqueue(request);
             String musicAbsPath = FileUtils.getMusicDir().concat(fileName);
             DownloadMusicInfo downloadMusicInfo = new DownloadMusicInfo(title, musicAbsPath, coverPath);

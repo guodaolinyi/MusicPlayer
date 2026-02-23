@@ -19,8 +19,7 @@ import java.util.List;
 import com.tinywo.musicplayer.model.Music;
 
 /**
- * 歌曲工具类
- * Created by wcy on 2015/11/27.
+ * 歌曲工具�? * Created by wcy on 2015/11/27.
  */
 public class MusicUtils {
     private static final String SELECTION = MediaStore.Audio.AudioColumns.SIZE + " >= ? AND " + MediaStore.Audio.AudioColumns.DURATION + " >= ?";
@@ -89,8 +88,7 @@ public class MusicUtils {
             music.setFileName(fileName);
             music.setFileSize(fileSize);
             if (++i <= 20) {
-                // 只加载前20首的缩略图
-                CoverLoader.get().loadThumb(music);
+                // 只加载前20首的缩略�?                CoverLoader.get().loadThumb(music);
             }
             musicList.add(music);
         }

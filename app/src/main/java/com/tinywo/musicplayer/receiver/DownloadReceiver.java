@@ -18,8 +18,7 @@ import com.tinywo.musicplayer.R;
 import com.tinywo.musicplayer.executor.DownloadMusicInfo;
 
 /**
- * 下载完成广播接收器
- * Created by hzwangchenyan on 2015/12/30.
+ * 下载完成广播接收�? * Created by hzwangchenyan on 2015/12/30.
  */
 public class DownloadReceiver extends BroadcastReceiver {
 

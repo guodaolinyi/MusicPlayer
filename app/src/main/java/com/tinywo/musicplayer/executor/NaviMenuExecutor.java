@@ -15,8 +15,7 @@ import com.tinywo.musicplayer.storage.preference.Preferences;
 import com.tinywo.musicplayer.utils.ToastUtils;
 
 /**
- * 导航菜单执行器
- * Created by hzwangchenyan on 2016/1/14.
+ * 导航菜单执行�? * Created by hzwangchenyan on 2016/1/14.
  */
 public class NaviMenuExecutor {
     private MusicActivity activity;
@@ -26,23 +25,22 @@ public class NaviMenuExecutor {
     }
 
     public boolean onNavigationItemSelected(MenuItem item) {
-        switch (item.getItemId()) {
-            case R.id.action_setting:
-                startActivity(SettingActivity.class);
-                return true;
-            case R.id.action_night:
-                nightMode();
-                break;
-            case R.id.action_timer:
-                timerDialog();
-                return true;
-            case R.id.action_exit:
-                activity.finish();
-                PlayService.startCommand(activity, Actions.ACTION_STOP);
-                return true;
-            case R.id.action_about:
-                startActivity(AboutActivity.class);
-                return true;
+        int itemId = item.getItemId();
+        if (itemId == R.id.action_setting) {
+            startActivity(SettingActivity.class);
+            return true;
+        } else if (itemId == R.id.action_night) {
+            nightMode();
+        } else if (itemId == R.id.action_timer) {
+            timerDialog();
+            return true;
+        } else if (itemId == R.id.action_exit) {
+            activity.finish();
+            PlayService.startCommand(activity, Actions.ACTION_STOP);
+            return true;
+        } else if (itemId == R.id.action_about) {
+            startActivity(AboutActivity.class);
+            return true;
         }
         return false;
     }

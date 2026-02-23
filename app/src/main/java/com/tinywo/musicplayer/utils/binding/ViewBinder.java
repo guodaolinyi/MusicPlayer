@@ -1,6 +1,7 @@
 package com.tinywo.musicplayer.utils.binding;
 
 import android.app.Activity;
+import android.content.Context;
 import android.view.View;
 
 import java.lang.reflect.Field;
@@ -23,8 +24,12 @@ public class ViewBinder {
 
                     Bind bind = field.getAnnotation(Bind.class);
                     if (bind != null) {
-                        int viewId = bind.value();
-                        field.set(target, source.findViewById(viewId));
+                        String idName = bind.value();
+                        Context context = source.getContext();
+                        int viewId = context.getResources().getIdentifier(idName, "id", context.getPackageName());
+                        if (viewId != 0) {
+                            field.set(target, source.findViewById(viewId));
+                        }
                     }
                 } catch (Exception e) {
                     e.printStackTrace();

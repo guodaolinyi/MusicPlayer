@@ -26,7 +26,7 @@ import com.tinywo.musicplayer.R;
  * Created by wcy on 2015/11/26.
  */
 public class SheetListFragment extends BaseFragment implements AdapterView.OnItemClickListener {
-    @Bind(R.id.lv_sheet)
+    @Bind(lv_sheet)
     private ListView lvPlaylist;
 
     private List<SheetInfo> mSongLists;

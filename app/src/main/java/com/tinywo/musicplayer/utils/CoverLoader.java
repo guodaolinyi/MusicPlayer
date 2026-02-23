@@ -18,8 +18,7 @@ import com.tinywo.musicplayer.R;
 import com.tinywo.musicplayer.model.Music;
 
 /**
- * 专辑封面图片加载器
- * Created by wcy on 2015/11/27.
+ * 专辑封面图片加载�? * Created by wcy on 2015/11/27.
  */
 public class CoverLoader {
     public static final int THUMBNAIL_MAX_LENGTH = 500;
@@ -49,8 +48,7 @@ public class CoverLoader {
     public void init(Context context) {
         this.context = context.getApplicationContext();
 
-        // 获取当前进程的可用内存（单位KB）
-        int maxMemory = (int) (Runtime.getRuntime().maxMemory() / 1024);
+        // 获取当前进程的可用内存（单位KB�?        int maxMemory = (int) (Runtime.getRuntime().maxMemory() / 1024);
         // 缓存大小为当前进程可用内存的1/8
         int cacheSize = maxMemory / 8;
         LruCache<String, Bitmap> thumbCache = new LruCache<String, Bitmap>(cacheSize) {

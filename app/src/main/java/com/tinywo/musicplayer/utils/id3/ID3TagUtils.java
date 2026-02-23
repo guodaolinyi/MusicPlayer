@@ -10,7 +10,7 @@ import org.blinkenlights.jid3.v2.ID3V2_3_0Tag;
 import java.io.File;
 
 /**
- * ID3 Tag 工具类<br>
+ * ID3 Tag 工具�?br>
  * 基于<a href="https://blinkenlights.org/jid3/">JID3</a>编写<br>
  * Created by hzwangchenyan on 2017/8/11.
  */

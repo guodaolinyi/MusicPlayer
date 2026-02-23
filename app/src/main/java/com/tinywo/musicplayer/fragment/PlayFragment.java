@@ -51,33 +51,33 @@ import com.tinywo.musicplayer.R;
 public class PlayFragment extends BaseFragment implements View.OnClickListener,
         ViewPager.OnPageChangeListener, SeekBar.OnSeekBarChangeListener, OnPlayerEventListener,
         LrcView.OnPlayClickListener {
-    @Bind(R.id.ll_content)
+    @Bind("ll_content")
     private LinearLayout llContent;
-    @Bind(R.id.iv_play_page_bg)
+    @Bind("iv_play_page_bg")
     private ImageView ivPlayingBg;
-    @Bind(R.id.iv_back)
+    @Bind("iv_back")
     private ImageView ivBack;
-    @Bind(R.id.tv_title)
+    @Bind("tv_title")
     private TextView tvTitle;
-    @Bind(R.id.tv_artist)
+    @Bind("tv_artist")
     private TextView tvArtist;
-    @Bind(R.id.vp_play_page)
+    @Bind("vp_play_page")
     private ViewPager vpPlay;
-    @Bind(R.id.il_indicator)
+    @Bind("il_indicator")
     private IndicatorLayout ilIndicator;
-    @Bind(R.id.sb_progress)
+    @Bind("sb_progress")
     private SeekBar sbProgress;
-    @Bind(R.id.tv_current_time)
+    @Bind("tv_current_time")
     private TextView tvCurrentTime;
-    @Bind(R.id.tv_total_time)
+    @Bind("tv_total_time")
     private TextView tvTotalTime;
-    @Bind(R.id.iv_mode)
+    @Bind("iv_mode")
     private ImageView ivMode;
-    @Bind(R.id.iv_play)
+    @Bind("iv_play")
     private ImageView ivPlay;
-    @Bind(R.id.iv_next)
+    @Bind("iv_next")
     private ImageView ivNext;
-    @Bind(R.id.iv_prev)
+    @Bind("iv_prev")
     private ImageView ivPrev;
     private AlbumCoverView mAlbumCoverView;
     private LrcView mLrcViewSingle;
@@ -203,22 +203,17 @@ public class PlayFragment extends BaseFragment implements View.OnClickListener,
 
     @Override
     public void onClick(View v) {
-        switch (v.getId()) {
-            case R.id.iv_back:
-                onBackPressed();
-                break;
-            case R.id.iv_mode:
-                switchPlayMode();
-                break;
-            case R.id.iv_play:
-                play();
-                break;
-            case R.id.iv_next:
-                next();
-                break;
-            case R.id.iv_prev:
-                prev();
-                break;
+        int id = v.getId();
+        if (id == R.id.iv_back) {
+            onBackPressed();
+        } else if (id == R.id.iv_mode) {
+            switchPlayMode();
+        } else if (id == R.id.iv_play) {
+            play();
+        } else if (id == R.id.iv_next) {
+            next();
+        } else if (id == R.id.iv_prev) {
+            prev();
         }
     }
 

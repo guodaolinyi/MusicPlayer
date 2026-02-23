@@ -48,11 +48,11 @@ public class OnlineMusicActivity extends BaseActivity implements OnItemClickList
         , OnMoreClickListener, AutoLoadListView.OnLoadListener {
     private static final int MUSIC_LIST_SIZE = 20;
 
-    @Bind(R.id.lv_online_music_list)
+    @Bind("lv_online_music_list")
     private AutoLoadListView lvOnlineMusic;
-    @Bind(R.id.ll_loading)
+    @Bind("ll_loading")
     private LinearLayout llLoading;
-    @Bind(R.id.ll_load_fail)
+    @Bind("ll_load_fail")
     private LinearLayout llLoadFail;
     private View vHeader;
     private SheetInfo mListInfo;

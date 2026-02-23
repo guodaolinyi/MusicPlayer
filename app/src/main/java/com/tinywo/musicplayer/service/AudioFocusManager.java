@@ -31,8 +31,7 @@ public class AudioFocusManager implements AudioManager.OnAudioFocusChangeListene
             // 重新获得焦点
             case AudioManager.AUDIOFOCUS_GAIN:
                 if (isPausedByFocusLossTransient) {
-                    // 通话结束，恢复播放
-                    AudioPlayer.get().startPlayer();
+                    // 通话结束，恢复播�?                    AudioPlayer.get().startPlayer();
                 }
 
                 // 恢复音量
@@ -51,8 +50,7 @@ public class AudioFocusManager implements AudioManager.OnAudioFocusChangeListene
                 break;
             // 瞬间丢失焦点，如通知
             case AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK:
-                // 音量减小为一半
-                AudioPlayer.get().getMediaPlayer().setVolume(0.5f, 0.5f);
+                // 音量减小为一�?                AudioPlayer.get().getMediaPlayer().setVolume(0.5f, 0.5f);
                 break;
         }
     }

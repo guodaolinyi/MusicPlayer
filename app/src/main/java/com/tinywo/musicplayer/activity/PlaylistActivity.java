@@ -19,7 +19,7 @@ import com.tinywo.musicplayer.utils.binding.Bind;
  * 播放列表
  */
 public class PlaylistActivity extends BaseActivity implements AdapterView.OnItemClickListener, OnMoreClickListener, OnPlayerEventListener {
-    @Bind(R.id.lv_playlist)
+    @Bind("lv_playlist")
     private ListView lvPlaylist;
 
     private PlaylistAdapter adapter;

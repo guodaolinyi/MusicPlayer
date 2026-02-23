@@ -22,8 +22,7 @@ public class ArtistInfo {
     // 歌手链接
     @SerializedName("url")
     private String url;
-    // 歌手简介
-    @SerializedName("intro")
+    // 歌手简�?    @SerializedName("intro")
     private String intro;
     // 头像
     @SerializedName("avatar_s1000")

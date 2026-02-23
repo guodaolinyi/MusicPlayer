@@ -22,8 +22,7 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 import com.tinywo.musicplayer.utils.binding.ViewBinder;
 
 /**
- * 歌单列表适配器
- * Created by wcy on 2015/12/19.
+ * 歌单列表适配�? * Created by wcy on 2015/12/19.
  */
 public class SheetAdapter extends BaseAdapter {
     private static final int TYPE_PROFILE = 0;
@@ -110,9 +109,9 @@ public class SheetAdapter extends BaseAdapter {
         if (sheetInfo.getCoverUrl() == null) {
             holderMusicList.tvMusic1.setTag(sheetInfo.getTitle());
             holderMusicList.ivCover.setImageResource(R.drawable.default_cover);
-            holderMusicList.tvMusic1.setText("1.加载中…");
-            holderMusicList.tvMusic2.setText("2.加载中…");
-            holderMusicList.tvMusic3.setText("3.加载中…");
+            holderMusicList.tvMusic1.setText("1.加载中�?);
+            holderMusicList.tvMusic2.setText("2.加载中�?);
+            holderMusicList.tvMusic3.setText("3.加载中�?);
             HttpClient.getSongListInfo(sheetInfo.getType(), 3, 0, new HttpCallback<OnlineMusicList>() {
                 @Override
                 public void onSuccess(OnlineMusicList response) {
@@ -171,7 +170,7 @@ public class SheetAdapter extends BaseAdapter {
     }
 
     private static class ViewHolderProfile {
-        @Bind(R.id.tv_profile)
+        @Bind(tv_profile)
         private TextView tvProfile;
 
         public ViewHolderProfile(View view) {
@@ -180,15 +179,15 @@ public class SheetAdapter extends BaseAdapter {
     }
 
     private static class ViewHolderMusicList {
-        @Bind(R.id.iv_cover)
+        @Bind(iv_cover)
         private ImageView ivCover;
-        @Bind(R.id.tv_music_1)
+        @Bind(tv_music_1)
         private TextView tvMusic1;
-        @Bind(R.id.tv_music_2)
+        @Bind(tv_music_2)
         private TextView tvMusic2;
-        @Bind(R.id.tv_music_3)
+        @Bind(tv_music_3)
         private TextView tvMusic3;
-        @Bind(R.id.v_divider)
+        @Bind(v_divider)
         private View vDivider;
 
         public ViewHolderMusicList(View view) {

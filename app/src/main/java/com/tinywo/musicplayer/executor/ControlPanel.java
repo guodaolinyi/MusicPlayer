@@ -22,19 +22,19 @@ import com.tinywo.musicplayer.R;
  * Created by hzwangchenyan on 2018/1/26.
  */
 public class ControlPanel implements View.OnClickListener, OnPlayerEventListener {
-    @Bind(R.id.iv_play_bar_cover)
+    @Bind("iv_play_bar_cover")
     private ImageView ivPlayBarCover;
-    @Bind(R.id.tv_play_bar_title)
+    @Bind("tv_play_bar_title")
     private TextView tvPlayBarTitle;
-    @Bind(R.id.tv_play_bar_artist)
+    @Bind("tv_play_bar_artist")
     private TextView tvPlayBarArtist;
-    @Bind(R.id.iv_play_bar_play)
+    @Bind("iv_play_bar_play")
     private ImageView ivPlayBarPlay;
-    @Bind(R.id.iv_play_bar_next)
+    @Bind("iv_play_bar_next")
     private ImageView ivPlayBarNext;
-    @Bind(R.id.v_play_bar_playlist)
+    @Bind("v_play_bar_playlist")
     private ImageView vPlayBarPlaylist;
-    @Bind(R.id.pb_play_bar)
+    @Bind("pb_play_bar")
     private ProgressBar mProgressBar;
 
     public ControlPanel(View view) {
@@ -47,18 +47,15 @@ public class ControlPanel implements View.OnClickListener, OnPlayerEventListener
 
     @Override
     public void onClick(View v) {
-        switch (v.getId()) {
-            case R.id.iv_play_bar_play:
-                AudioPlayer.get().playPause();
-                break;
-            case R.id.iv_play_bar_next:
-                AudioPlayer.get().next();
-                break;
-            case R.id.v_play_bar_playlist:
-                Context context = vPlayBarPlaylist.getContext();
-                Intent intent = new Intent(context, PlaylistActivity.class);
-                context.startActivity(intent);
-                break;
+        int id = v.getId();
+        if (id == R.id.iv_play_bar_play) {
+            AudioPlayer.get().playPause();
+        } else if (id == R.id.iv_play_bar_next) {
+            AudioPlayer.get().next();
+        } else if (id == R.id.v_play_bar_playlist) {
+            Context context = vPlayBarPlaylist.getContext();
+            Intent intent = new Intent(context, PlaylistActivity.class);
+            context.startActivity(intent);
         }
     }
 

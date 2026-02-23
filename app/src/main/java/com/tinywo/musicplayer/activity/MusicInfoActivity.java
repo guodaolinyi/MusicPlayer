@@ -32,21 +32,21 @@ import com.tinywo.musicplayer.utils.id3.ID3TagUtils;
 import com.tinywo.musicplayer.utils.id3.ID3Tags;
 
 public class MusicInfoActivity extends BaseActivity implements View.OnClickListener {
-    @Bind(R.id.iv_music_info_cover)
+    @Bind("iv_music_info_cover")
     private ImageView ivCover;
-    @Bind(R.id.et_music_info_title)
+    @Bind("et_music_info_title")
     private EditText etTitle;
-    @Bind(R.id.et_music_info_artist)
+    @Bind("et_music_info_artist")
     private EditText etArtist;
-    @Bind(R.id.et_music_info_album)
+    @Bind("et_music_info_album")
     private EditText etAlbum;
-    @Bind(R.id.tv_music_info_duration)
+    @Bind("tv_music_info_duration")
     private TextView tvDuration;
-    @Bind(R.id.tv_music_info_file_name)
+    @Bind("tv_music_info_file_name")
     private TextView tvFileName;
-    @Bind(R.id.tv_music_info_file_size)
+    @Bind("tv_music_info_file_size")
     private TextView tvFileSize;
-    @Bind(R.id.tv_music_info_file_path)
+    @Bind("tv_music_info_file_path")
     private TextView tvFilePath;
 
     private Music mMusic;
@@ -156,7 +156,7 @@ public class MusicInfoActivity extends BaseActivity implements View.OnClickListe
 
     private void save() {
         if (!mMusicFile.exists()) {
-            ToastUtils.show("歌曲文件不存在");
+            ToastUtils.show("歌曲文件不存�?);
             return;
         }
 
@@ -167,8 +167,7 @@ public class MusicInfoActivity extends BaseActivity implements View.OnClickListe
                 .build();
         ID3TagUtils.setID3Tags(mMusicFile, id3Tags, false);
 
-        // 刷新媒体库
-        Intent intent = new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.fromFile(mMusicFile));
+        // 刷新媒体�?        Intent intent = new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.fromFile(mMusicFile));
         sendBroadcast(intent);
 
         ToastUtils.show("保存成功");

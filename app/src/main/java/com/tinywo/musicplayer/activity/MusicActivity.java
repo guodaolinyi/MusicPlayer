@@ -37,21 +37,21 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 
 public class MusicActivity extends BaseActivity implements View.OnClickListener, QuitTimer.OnTimerListener,
         NavigationView.OnNavigationItemSelectedListener, ViewPager.OnPageChangeListener {
-    @Bind(R.id.drawer_layout)
+    @Bind("drawer_layout")
     private DrawerLayout drawerLayout;
-    @Bind(R.id.navigation_view)
+    @Bind("navigation_view")
     private NavigationView navigationView;
-    @Bind(R.id.iv_menu)
+    @Bind("iv_menu")
     private ImageView ivMenu;
-    @Bind(R.id.iv_search)
+    @Bind("iv_search")
     private ImageView ivSearch;
-    @Bind(R.id.tv_local_music)
+    @Bind("tv_local_music")
     private TextView tvLocalMusic;
-    @Bind(R.id.tv_online_music)
+    @Bind("tv_online_music")
     private TextView tvOnlineMusic;
-    @Bind(R.id.viewpager)
+    @Bind("viewpager")
     private ViewPager mViewPager;
-    @Bind(R.id.fl_play_bar)
+    @Bind("fl_play_bar")
     private FrameLayout flPlayBar;
 
     private View vNavigationHeader;
@@ -146,22 +146,17 @@ public class MusicActivity extends BaseActivity implements View.OnClickListener,
 
     @Override
     public void onClick(View v) {
-        switch (v.getId()) {
-            case R.id.iv_menu:
-                drawerLayout.openDrawer(GravityCompat.START);
-                break;
-            case R.id.iv_search:
-                startActivity(new Intent(this, SearchMusicActivity.class));
-                break;
-            case R.id.tv_local_music:
-                mViewPager.setCurrentItem(0);
-                break;
-            case R.id.tv_online_music:
-                mViewPager.setCurrentItem(1);
-                break;
-            case R.id.fl_play_bar:
-                showPlayingFragment();
-                break;
+        int id = v.getId();
+        if (id == R.id.iv_menu) {
+            drawerLayout.openDrawer(GravityCompat.START);
+        } else if (id == R.id.iv_search) {
+            startActivity(new Intent(this, SearchMusicActivity.class));
+        } else if (id == R.id.tv_local_music) {
+            mViewPager.setCurrentItem(0);
+        } else if (id == R.id.tv_online_music) {
+            mViewPager.setCurrentItem(1);
+        } else if (id == R.id.fl_play_bar) {
+            showPlayingFragment();
         }
     }
 

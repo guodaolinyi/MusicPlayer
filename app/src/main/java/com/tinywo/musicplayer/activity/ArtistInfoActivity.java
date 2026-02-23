@@ -29,13 +29,13 @@ import com.tinywo.musicplayer.utils.ViewUtils;
 import com.tinywo.musicplayer.utils.binding.Bind;
 
 public class ArtistInfoActivity extends BaseActivity {
-    @Bind(R.id.sv_artist_info)
+    @Bind("sv_artist_info")
     private ScrollView svArtistInfo;
-    @Bind(R.id.ll_artist_info_container)
+    @Bind("ll_artist_info_container")
     private LinearLayout llArtistInfoContainer;
-    @Bind(R.id.ll_loading)
+    @Bind("ll_loading")
     private LinearLayout llLoading;
-    @Bind(R.id.ll_load_fail)
+    @Bind("ll_load_fail")
     private LinearLayout llLoadFail;
 
     public static void start(Context context, String tingUid) {
