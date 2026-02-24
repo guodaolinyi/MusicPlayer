@@ -4,7 +4,8 @@ import android.content.Context;
 import android.view.WindowManager;
 
 /**
- * 工具�? * Created by hzwangchenyan on 2016/1/6.
+ * 工具类
+ * Created by hzwangchenyan on 2016/1/6.
  */
 public class ScreenUtils {
     private static Context sContext;

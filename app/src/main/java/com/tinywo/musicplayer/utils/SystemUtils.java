@@ -16,7 +16,8 @@ import java.util.Locale;
 public class SystemUtils {
 
     /**
-     * 判断是否有Activity在运�?     */
+     * 判断是否有Activity在运行
+     */
     public static boolean isStackResumed(Context context) {
         ActivityManager manager = (ActivityManager) context.getSystemService(Context.ACTIVITY_SERVICE);
         List<ActivityManager.RunningTaskInfo> runningTaskInfos = manager.getRunningTasks(1);
@@ -25,7 +26,8 @@ public class SystemUtils {
     }
 
     /**
-     * 判断Service是否在运�?     */
+     * 判断Service是否在运行
+     */
     public static boolean isServiceRunning(Context context, Class<? extends Service> serviceClass) {
         ActivityManager manager = (ActivityManager) context.getSystemService(Context.ACTIVITY_SERVICE);
         for (ActivityManager.RunningServiceInfo service : manager.getRunningServices(Integer.MAX_VALUE)) {

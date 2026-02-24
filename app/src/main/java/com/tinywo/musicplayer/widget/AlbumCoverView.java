@@ -126,7 +126,8 @@ public class AlbumCoverView extends View implements ValueAnimator.AnimatorUpdate
                 mDiscPoint.x + mDiscBitmap.getWidth() + mCoverBorderWidth, mDiscPoint.y + mDiscBitmap.getHeight() + mCoverBorderWidth);
         mCoverBorder.draw(canvas);
         // 3.绘制黑胶
-        // 设置旋转中心和旋转角度，setRotate和preTranslate顺序很重�?        mDiscMatrix.setRotate(mDiscRotation, mDiscCenterPoint.x, mDiscCenterPoint.y);
+        // 设置旋转中心和旋转角度，setRotate和preTranslate顺序很重要
+        mDiscMatrix.setRotate(mDiscRotation, mDiscCenterPoint.x, mDiscCenterPoint.y);
         // 设置图片起始坐标
         mDiscMatrix.preTranslate(mDiscPoint.x, mDiscPoint.y);
         canvas.drawBitmap(mDiscBitmap, mDiscMatrix, null);

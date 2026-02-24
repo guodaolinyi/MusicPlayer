@@ -24,34 +24,46 @@ import com.tinywo.musicplayer.utils.binding.ViewBinder;
  * 更新天气
  * Created by wcy on 2016/1/17.
  * <p>
- * 天气现象�? * <p>
- * �? * 多云
- * �? * 阵雨
- * 雷阵�? * 雷阵雨并伴有冰雹
- * 雨夹�? * 小雨
+ * 天气现象代码：
+ * <p>
+ * 晴
+ * 多云
+ * 阴
+ * 阵雨
+ * 雷阵雨
+ * 雷阵雨并伴有冰雹
+ * 雨夹雪
+ * 小雨
  * 中雨
  * 大雨
  * 暴雨
- * 大暴�? * 特大暴雨
+ * 大暴雨
+ * 特大暴雨
  * 阵雪
  * 小雪
  * 中雪
  * 大雪
  * 暴雪
- * �? * 冻雨
- * 沙尘�? * 小雨-中雨
+ * 雾
+ * 冻雨
+ * 沙尘暴
+ * 小雨-中雨
  * 中雨-大雨
  * 大雨-暴雨
- * 暴雨-大暴�? * 大暴�?特大暴雨
+ * 暴雨-大暴雨
+ * 大暴雨-特大暴雨
  * 小雪-中雪
  * 中雪-大雪
  * 大雪-暴雪
  * 浮尘
  * 扬沙
  * 强沙尘暴
- * �? * 龙卷�? * 弱高吹雪
+ * 霾
+ * 龙卷风
+ * 弱高吹雪
  * 轻霾
- * �? */
+ * 霾
+ */
 public class WeatherExecutor implements IExecutor, AMapLocalWeatherListener {
     private static final String TAG = "WeatherExecutor";
     private Context mContext;
@@ -118,7 +130,7 @@ public class WeatherExecutor implements IExecutor, AMapLocalWeatherListener {
         }
         int hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY);
         int resId;
-        if (weather.contains("�?)) {
+        if (weather.contains("晴")) {
             if (hour >= 7 && hour < 19) {
                 resId = R.drawable.ic_weather_sunny;
             } else {
@@ -130,21 +142,21 @@ public class WeatherExecutor implements IExecutor, AMapLocalWeatherListener {
             } else {
                 resId = R.drawable.ic_weather_cloudy_night;
             }
-        } else if (weather.contains("�?)) {
+        } else if (weather.contains("阴")) {
             resId = R.drawable.ic_weather_overcast;
-        } else if (weather.contains("雷阵�?)) {
+        } else if (weather.contains("雷阵雨")) {
             resId = R.drawable.ic_weather_thunderstorm;
-        } else if (weather.contains("雨夹�?)) {
+        } else if (weather.contains("雨夹雪")) {
             resId = R.drawable.ic_weather_sleet;
-        } else if (weather.contains("�?)) {
+        } else if (weather.contains("雨")) {
             resId = R.drawable.ic_weather_rain;
-        } else if (weather.contains("�?)) {
+        } else if (weather.contains("雪")) {
             resId = R.drawable.ic_weather_snow;
-        } else if (weather.contains("�?) || weather.contains("�?)) {
+        } else if (weather.contains("雾") || weather.contains("霾")) {
             resId = R.drawable.ic_weather_foggy;
-        } else if (weather.contains("�?) || weather.contains("�?)) {
+        } else if (weather.contains("台风") || weather.contains("飓风")) {
             resId = R.drawable.ic_weather_typhoon;
-        } else if (weather.contains("�?) || weather.contains("�?)) {
+        } else if (weather.contains("沙尘") || weather.contains("沙暴")) {
             resId = R.drawable.ic_weather_sandstorm;
         } else {
             resId = R.drawable.ic_weather_cloudy;

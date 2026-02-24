@@ -3,7 +3,8 @@ package com.tinywo.musicplayer.service;
 import com.tinywo.musicplayer.model.Music;
 
 /**
- * 播放进度监听�? * Created by hzwangchenyan on 2015/12/17.
+ * 播放进度监听器
+ * Created by hzwangchenyan on 2015/12/17.
  */
 public interface OnPlayerEventListener {
 
@@ -28,6 +29,7 @@ public interface OnPlayerEventListener {
     void onPublish(int progress);
 
     /**
-     * 缓冲百分�?     */
+     * 缓冲百分比
+     */
     void onBufferingUpdate(int percent);
 }

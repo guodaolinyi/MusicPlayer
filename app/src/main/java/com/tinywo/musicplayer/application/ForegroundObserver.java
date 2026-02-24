@@ -89,7 +89,8 @@ public class ForegroundObserver implements Application.ActivityLifecycleCallback
         resumeActivityCount++;
         if (!isForeground && resumeActivityCount > 0) {
             isForeground = true;
-            // 从后台进入前�?            Log.i(TAG, "app in foreground");
+            // 从后台进入前台
+            Log.i(TAG, "app in foreground");
             notify(activity, true);
         }
     }
@@ -102,7 +103,8 @@ public class ForegroundObserver implements Application.ActivityLifecycleCallback
             public void run() {
                 if (isForeground && resumeActivityCount == 0) {
                     isForeground = false;
-                    // 从前台进入后�?                    Log.i(TAG, "app in background");
+                    // 从前台进入后台
+                    Log.i(TAG, "app in background");
                     ForegroundObserver.this.notify(activity, false);
                 }
             }

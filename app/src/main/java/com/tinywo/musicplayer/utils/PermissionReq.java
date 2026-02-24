@@ -20,8 +20,9 @@ import java.util.Set;
 import java.util.concurrent.atomic.AtomicInteger;
 
 /**
- * Android运行时权限申�? * <p>
- * 需要申请的权限列表�?a "href=https://developer.android.google.cn/guide/topics/security/permissions.html?hl=zh-cn#normal-dangerous">Google Doc</a>
+ * Android运行时权限申请
+ * <p>
+ * 需要申请的权限列表：<a href="https://developer.android.google.cn/guide/topics/security/permissions.html?hl=zh-cn#normal-dangerous">Google Doc</a>
  * <p>
  * -CALENDAR<br>
  * {@link android.Manifest.permission#READ_CALENDAR}<br>

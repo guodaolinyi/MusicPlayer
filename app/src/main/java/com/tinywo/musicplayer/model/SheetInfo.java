@@ -10,10 +10,22 @@ public class SheetInfo implements Serializable {
     private String title;
     /**
      * #主打榜单
-     * 1.新歌�?     * 2.热歌�?     * #分类榜单
-     * 20.华语金曲�?     * 21.欧美金曲�?     * 24.影视金曲�?     * 23.情歌对唱�?     * 25.网络歌曲�?     * 22.经典老歌�?     * 11.摇滚�?     * #媒体榜单
-     * 6.KTV热歌�?     * 8.Billboard
-     * 18.Hito中文�?     * 7.叱咤歌曲�?     */
+     * 1.新歌榜
+     * 2.热歌榜
+     * #分类榜单
+     * 20.华语金曲
+     * 21.欧美金曲
+     * 24.影视金曲
+     * 23.情歌对唱
+     * 25.网络歌曲
+     * 22.经典老歌
+     * 11.摇滚
+     * #媒体榜单
+     * 6.KTV热歌
+     * 8.Billboard
+     * 18.Hito中文
+     * 7.叱咤歌曲
+     */
     private String type;
     private String coverUrl;
     private String music1;

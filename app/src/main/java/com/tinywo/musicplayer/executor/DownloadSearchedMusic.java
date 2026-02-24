@@ -13,7 +13,8 @@ import com.tinywo.musicplayer.utils.FileUtils;
 import java.io.File;
 
 /**
- * 下载搜索的音�? * Created by hzwangchenyan on 2016/1/13.
+ * 下载搜索的音乐
+ * Created by hzwangchenyan on 2016/1/13.
  */
 public abstract class DownloadSearchedMusic extends DownloadMusic {
     private SearchMusic.Song mSong;

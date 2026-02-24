@@ -5,6 +5,10 @@ android {
     namespace 'com.tinywo.musicplayer'
     compileSdkVersion Integer.parseInt(COMPILE_SDK_VERSION)
 
+    buildFeatures {
+        buildConfig true
+    }
+
     defaultConfig {
         applicationId "com.tinywo.musicplayer"
         minSdkVersion Integer.parseInt(MIN_SDK_VERSION)
@@ -13,6 +17,8 @@ android {
         versionName VERSION_NAME
 
         manifestPlaceholders = [AMAP_KEY: getLocalValue("AMAP_KEY")]
+        buildConfigField "String", "VERSION_NAME", "\"${VERSION_NAME}\""
+        buildConfigField "int", "VERSION_CODE", "${VERSION_CODE}"
     }
 
     signingConfigs {
@@ -42,6 +48,7 @@ android {
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
+        encoding "UTF-8"
     }
 
     lintOptions {
@@ -51,6 +58,9 @@ android {
 
     tasks.withType(JavaCompile).configureEach {
         options.compilerArgs.add("-Xlint:-options")
+        options.encoding = "UTF-8"
+        options.fork = true
+        options.forkOptions.jvmArgs += ['-Dfile.encoding=UTF-8']
     }
 }
 

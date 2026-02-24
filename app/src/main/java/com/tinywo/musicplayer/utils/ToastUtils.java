@@ -4,7 +4,8 @@ import android.content.Context;
 import android.widget.Toast;
 
 /**
- * Toast工具�? * Created by wcy on 2015/12/26.
+ * Toast工具类
+ * Created by wcy on 2015/12/26.
  */
 public class ToastUtils {
     private static Context sContext;

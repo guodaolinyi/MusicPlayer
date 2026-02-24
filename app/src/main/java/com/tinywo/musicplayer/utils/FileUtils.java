@@ -17,7 +17,8 @@ import com.tinywo.musicplayer.application.AppCache;
 import com.tinywo.musicplayer.model.Music;
 
 /**
- * 文件工具�? * Created by wcy on 2016/1/3.
+ * 文件工具类
+ * Created by wcy on 2016/1/3.
  */
 public class FileUtils {
     private static final String MP3 = ".mp3";
@@ -63,7 +64,8 @@ public class FileUtils {
 
     /**
      * 获取歌词路径<br>
-     * 先从已下载文件夹中查找，如果不存在，则从歌曲文件所在文件夹查找�?     *
+     * 先从已下载文件夹中查找，如果不存在，则从歌曲文件所在文件夹查找
+     *
      * @return 如果存在返回路径，否则返回null
      */
     public static String getLrcFilePath(Music music) {

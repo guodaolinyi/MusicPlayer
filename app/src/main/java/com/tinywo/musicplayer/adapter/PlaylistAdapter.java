@@ -20,7 +20,7 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 import com.tinywo.musicplayer.utils.binding.ViewBinder;
 
 /**
- * 本地音乐列表适配�? * Created by wcy on 2015/11/27.
+ * 本地音乐列表适配�? * Created by wcy on 2015/11/27.
  */
 public class PlaylistAdapter extends BaseAdapter {
     private List<Music> musicList;
@@ -85,17 +85,17 @@ public class PlaylistAdapter extends BaseAdapter {
     }
 
     private static class ViewHolder {
-        @Bind(v_playing)
+        @Bind("v_playing")
         private View vPlaying;
-        @Bind(iv_cover)
+        @Bind("iv_cover")
         private ImageView ivCover;
-        @Bind(tv_title)
+        @Bind("tv_title")
         private TextView tvTitle;
-        @Bind(tv_artist)
+        @Bind("tv_artist")
         private TextView tvArtist;
-        @Bind(iv_more)
+        @Bind("iv_more")
         private ImageView ivMore;
-        @Bind(v_divider)
+        @Bind("v_divider")
         private View vDivider;
 
         public ViewHolder(View view) {

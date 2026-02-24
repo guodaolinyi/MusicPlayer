@@ -86,7 +86,8 @@ public class MusicLoaderCallback implements LoaderManager.LoaderCallbacks {
             music.setFileName(fileName);
             music.setFileSize(fileSize);
             if (++counter <= 20) {
-                // 只加载前20首的缩略�?                CoverLoader.get().loadThumb(music);
+                // 只加载前20首的缩略图
+                CoverLoader.get().loadThumb(music);
             }
             musicList.add(music);
         }

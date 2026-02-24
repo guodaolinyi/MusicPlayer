@@ -46,9 +46,9 @@ import com.tinywo.musicplayer.R;
  * Created by wcy on 2015/11/26.
  */
 public class LocalMusicFragment extends BaseFragment implements AdapterView.OnItemClickListener, OnMoreClickListener {
-    @Bind(lv_local_music)
+    @Bind("lv_local_music")
     private ListView lvLocalMusic;
-    @Bind(v_searching)
+    @Bind("v_searching")
     private TextView vSearching;
 
     private Loader<Cursor> loader;
@@ -204,7 +204,8 @@ public class LocalMusicFragment extends BaseFragment implements AdapterView.OnIt
         dialog.setPositiveButton(R.string.delete, (dialog1, which) -> {
             File file = new File(music.getPath());
             if (file.delete()) {
-                // 刷新媒体�?                Intent intent =
+                // 刷新媒体库
+                Intent intent =
                         new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.parse("file://".concat(music.getPath())));
                 getContext().sendBroadcast(intent);
             }

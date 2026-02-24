@@ -14,7 +14,8 @@ import com.tinywo.musicplayer.model.Music;
 import com.tinywo.musicplayer.utils.FileUtils;
 
 /**
- * 播放搜索的音�? * Created by hzwangchenyan on 2016/1/13.
+ * 播放搜索的音乐
+ * Created by hzwangchenyan on 2016/1/13.
  */
 public abstract class PlaySearchedMusic extends PlayMusic {
     private SearchMusic.Song mSong;

@@ -156,7 +156,7 @@ public class MusicInfoActivity extends BaseActivity implements View.OnClickListe
 
     private void save() {
         if (!mMusicFile.exists()) {
-            ToastUtils.show("歌曲文件不存�?);
+            ToastUtils.show("歌曲文件不存在");
             return;
         }
 
@@ -167,7 +167,8 @@ public class MusicInfoActivity extends BaseActivity implements View.OnClickListe
                 .build();
         ID3TagUtils.setID3Tags(mMusicFile, id3Tags, false);
 
-        // 刷新媒体�?        Intent intent = new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.fromFile(mMusicFile));
+        // 刷新媒体库
+        Intent intent = new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.fromFile(mMusicFile));
         sendBroadcast(intent);
 
         ToastUtils.show("保存成功");

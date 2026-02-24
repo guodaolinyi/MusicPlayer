@@ -15,7 +15,7 @@ import com.tinywo.musicplayer.utils.binding.Bind;
 import com.tinywo.musicplayer.utils.binding.ViewBinder;
 
 /**
- * 搜索结果适配�? * Created by hzwangchenyan on 2016/1/13.
+ * 搜索结果适配�? * Created by hzwangchenyan on 2016/1/13.
  */
 public class SearchMusicAdapter extends BaseAdapter {
     private List<SearchMusic.Song> mData;
@@ -66,15 +66,15 @@ public class SearchMusicAdapter extends BaseAdapter {
     }
 
     private static class ViewHolder {
-        @Bind(iv_cover)
+        @Bind("iv_cover")
         private ImageView ivCover;
-        @Bind(tv_title)
+        @Bind("tv_title")
         private TextView tvTitle;
-        @Bind(tv_artist)
+        @Bind("tv_artist")
         private TextView tvArtist;
-        @Bind(iv_more)
+        @Bind("iv_more")
         private ImageView ivMore;
-        @Bind(v_divider)
+        @Bind("v_divider")
         private View vDivider;
 
         public ViewHolder(View view) {

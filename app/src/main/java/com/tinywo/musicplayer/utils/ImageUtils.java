@@ -16,7 +16,8 @@ import java.io.File;
 import com.tinywo.musicplayer.constants.RequestCode;
 
 /**
- * 图像工具�? * Created by wcy on 2015/11/29.
+ * 图像工具类
+ * Created by wcy on 2015/11/29.
  */
 public class ImageUtils {
     private static final int BLUR_RADIUS = 50;
@@ -265,7 +266,8 @@ public class ImageUtils {
     }
 
     /**
-     * 将图片放大或缩小到指定尺�?     */
+     * 将图片放大或缩小到指定尺寸
+     */
     public static Bitmap resizeImage(Bitmap source, int dstWidth, int dstHeight) {
         if (source == null) {
             return null;

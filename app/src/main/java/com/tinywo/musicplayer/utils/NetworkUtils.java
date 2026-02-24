@@ -5,7 +5,8 @@ import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 
 /**
- * 网络工具�? * Created by wcy on 2016/1/16.
+ * 网络工具类
+ * Created by wcy on 2016/1/16.
  */
 public class NetworkUtils {
 

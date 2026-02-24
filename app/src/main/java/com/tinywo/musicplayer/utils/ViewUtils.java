@@ -5,7 +5,8 @@ import android.view.View;
 import com.tinywo.musicplayer.enums.LoadStateEnum;
 
 /**
- * 视图工具�? * Created by hzwangchenyan on 2016/1/14.
+ * 视图工具类
+ * Created by hzwangchenyan on 2016/1/14.
  */
 public class ViewUtils {
     public static void changeViewState(View success, View loading, View fail, LoadStateEnum state) {
