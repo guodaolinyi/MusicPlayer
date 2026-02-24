@@ -88,8 +88,8 @@ public class MusicActivity extends BaseActivity implements View.OnClickListener,
 
     private void setupView() {
         // add navigation header
-        vNavigationHeader = LayoutInflater.from(this).inflate(R.layout.navigation_header, navigationView, false);
-        navigationView.addHeaderView(vNavigationHeader);
+        //vNavigationHeader = LayoutInflater.from(this).inflate(R.layout.navigation_header, navigationView, false);
+        //navigationView.addHeaderView(vNavigationHeader);
 
         // setup view pager
         mLocalMusicFragment = new LocalMusicFragment();

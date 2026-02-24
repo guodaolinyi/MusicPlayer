@@ -1,12 +1,14 @@
 package com.tinywo.musicplayer.application;
 
 import android.app.Notification;
+import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Bitmap;
 import android.graphics.Color;
+import android.os.Build;
 import android.support.v4.app.NotificationCompat;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -33,6 +35,7 @@ import com.tinywo.musicplayer.receiver.StatusBarReceiver;
  */
 public class Notifier {
     private static final int NOTIFICATION_ID = 0x111;
+    private static final String CHANNEL_ID = "music_player_channel";
     private PlayService playService;
     private NotificationManager notificationManager;
 
@@ -50,6 +53,15 @@ public class Notifier {
     public void init(PlayService playService) {
         this.playService = playService;
         notificationManager = (NotificationManager) playService.getSystemService(Context.NOTIFICATION_SERVICE);
+        createNotificationChannel();
+    }
+
+    private void createNotificationChannel() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            NotificationChannel channel = new NotificationChannel(CHANNEL_ID, "Music Player", NotificationManager.IMPORTANCE_LOW);
+            channel.setDescription("Music player foreground service");
+            notificationManager.createNotificationChannel(channel);
+        }
     }
 
     public void showPlay(Music music) {
@@ -79,8 +91,13 @@ public class Notifier {
         intent.addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         PendingIntent pendingIntent = PendingIntent.getActivity(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT);
-        NotificationCompat.Builder builder = new NotificationCompat.Builder(context)
-                .setContentIntent(pendingIntent)
+        NotificationCompat.Builder builder;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            builder = new NotificationCompat.Builder(context, CHANNEL_ID);
+        } else {
+            builder = new NotificationCompat.Builder(context);
+        }
+        builder.setContentIntent(pendingIntent)
                 .setSmallIcon(R.drawable.ic_notification)
                 .setCustomContentView(getRemoteViews(context, music, isPlaying));
         return builder.build();
